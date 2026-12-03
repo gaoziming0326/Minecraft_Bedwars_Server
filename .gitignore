@@ -1,0 +1,78 @@
+# ---- 运行时服务端（不进入仓库）----
+/server/
+/lobby/
+/bwlobby/
+/rooms/
+/velocity/
+/geyser/
+/shared/
+/node/
+/instances/
+/arena-gen/
+/bot/node_modules/
+/velocity-hub/build/
+/bwlobby-plugin/build/
+/room-plugin/build/
+/lobby-plugin/build/
+/tools/jdk25/
+/tools/downloads/
+/tools/__pycache__/
+/tools/mapgen/out-c/
+/dist/
+/build/
+/src/
+/patches/
+
+# ---- 世界与玩家数据 ----
+**/world/
+**/world_nether/
+**/world_the_end/
+**/playerdata/
+**/stats/
+**/advancements/
+**/usercache.json
+**/session.lock
+**/level.dat
+**/level.dat_old
+
+# ---- 密钥与凭据 ----
+**/forwarding.secret
+**/key.pem
+**/nethernet/
+**/credentials.json
+**/*.pem
+**/.env
+
+# ---- 配置（含密码，请使用 templates/ 中的示例）----
+**/server.properties
+**/ops.json
+**/whitelist.json
+**/banned-players.json
+**/banned-ips.json
+**/plugins/**/config.yml
+**/plugins/**/database.yml
+**/plugins/**/settings.yml
+**/plugins/Geyser*/config.yml
+
+# ---- 日志与缓存 ----
+**/logs/
+**/cache/
+**/Cache/
+**/*.log
+**/*.log.gz
+**/*.bak
+**/*.bak-*
+**/crash-reports/
+**/.paper-remapped/
+
+# ---- 二进制与构建产物 ----
+**/*.jar
+**/*.class
+**/*.zip
+**/*.bundle
+
+# ---- 编辑器/系统 ----
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

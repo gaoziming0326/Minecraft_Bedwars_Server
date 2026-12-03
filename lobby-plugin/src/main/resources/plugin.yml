@@ -1,0 +1,11 @@
+name: Lobby
+version: 1.0.0
+main: com.bedwars.lobby.LobbyPlugin
+api-version: 1.20
+description: 大厅插件：自动搭建平台、传送门进入起床战争、进服欢迎信息
+author: BedWarsTest
+commands:
+  lobbyedit:
+    description: 切换大厅编辑模式（允许自由破坏/放置方块）
+    usage: /lobbyedit [on|off]
+    permission: op

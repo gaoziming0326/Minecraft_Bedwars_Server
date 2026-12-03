@@ -1,0 +1,13 @@
+name: BwLobbySelector
+version: 1.0.0
+main: com.bedwars.bwlobby.BwLobbySelector
+api-version: '1.21'
+author: bedwars
+description: BedWars 专用大厅 - 选择游戏并传送到独立房间
+commands:
+  bwgui:
+    description: 打开游戏选择界面
+    usage: /bwgui
+  games:
+    description: 打开游戏选择界面
+    usage: /games

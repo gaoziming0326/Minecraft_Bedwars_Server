@@ -1,0 +1,6 @@
+name: RoomAutoJoin
+version: 1.0.0
+main: com.bedwars.room.RoomAutoJoin
+api-version: '1.21'
+author: bedwars
+description: 玩家进入房间服务器后自动加入本房间竞技场

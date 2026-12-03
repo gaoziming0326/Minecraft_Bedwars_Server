@@ -1,0 +1,8 @@
+{
+  "id": "hub",
+  "name": "HubCommand",
+  "version": "1.0.0",
+  "description": "输入 /hub 返回大厅",
+  "authors": ["BedWars"],
+  "main": "com.bedwars.hub.HubPlugin"
+}

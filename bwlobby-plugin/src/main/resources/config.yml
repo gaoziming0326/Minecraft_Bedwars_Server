@@ -1,0 +1,14 @@
+# 槽位 -> 房间服务器（Velocity 中的服务器名）
+rooms:
+  11:
+    server: bedwars-1
+    name: 岛屿
+    material: GRASS_BLOCK
+  13:
+    server: bedwars-2
+    name: 峡谷
+    material: SAND
+  15:
+    server: bedwars-3
+    name: 高塔
+    material: STONE_BRICKS

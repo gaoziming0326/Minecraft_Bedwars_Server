@@ -1,0 +1,28 @@
+# 复制为各服务端的 server.properties，按需修改
+# 注意：rcon.password 必须改为强随机值，不要提交真实文件
+
+server-port=25565
+server-ip=
+max-players=50
+online-mode=false
+motd=BedWars Server
+level-name=world
+level-type=minecraft\:flat
+generator-settings={"layers"\:[{"block"\:"minecraft\:bedrock","height"\:1},{"block"\:"minecraft\:dirt","height"\:2},{"block"\:"minecraft\:grass_block","height"\:1}],"biome"\:"minecraft\:plains"}
+gamemode=adventure
+difficulty=peaceful
+spawn-protection=0
+enable-command-block=false
+allow-flight=true
+
+enable-rcon=true
+rcon.port=25575
+rcon.password=CHANGE_ME_STRONG_RANDOM
+broadcast-rcon-to-ops=false
+
+# Velocity 转发（Paper 端在 config/paper-global.yml 中启用）
+# proxies:
+#   velocity:
+#     enabled: true
+#     online-mode: true
+#     secret: 与 velocity/forwarding.secret 一致
