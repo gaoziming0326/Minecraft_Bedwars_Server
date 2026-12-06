@@ -76,3 +76,10 @@
 .idea/
 Thumbs.db
 .DS_Store
+
+# ---- 本地敏感/备份（不发布）----
+/rcon-passwords.txt
+/backups/
+/diag-plugin/build/
+/tools/mapgen/out-c/
+/docs/私有仓说明.md
